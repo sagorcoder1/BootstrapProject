@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/media.css">
+  </head>
+  <body>
+    <!--Navbar Start-->
+    <nav class="navbar navbar-expand-md">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="images/logo.png" alt="logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">FAQ</a>
+            </li>
+          </ul>
+          <div class="button">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Join us</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!--Navbar End-->
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Join Now</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-lg-12">
+                <form action="" method="POST">
+                  <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <input type="text" class="form-control">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Phone</label>
+                    <input type="text" class="form-control">
+                  </div>
+                  <div class="mb-3 joinbtn text-center">
+                    <button type="submit">Join</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <!--Banner start-->
+    <section id="banner">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 col-md-7">
+            <div class="banner-left">
+              <h1>Better Future For you</h1>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
+                vitae orci at sit non. Lorem tincidunt feugiat ut diam dolor
+                hendrerit dictum.
+              </p>
+              <a href="">Learn More</a>
+              <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal2" class="btn2">
+                <i class="fa-regular fa-circle-play"></i> Watch</a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-5">
+            <div class="banner-img">
+              <img src="images/banner-img.png" class="img-fluid w-100" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Banner End-->
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">Watch Video</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <iframe width="100%" height="315" src="https://www.youtube.com/embed/jfrclp6nfqs?si=oxeE_zkPUIe0ravd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Welcome Start-->
+    <section id="welcome">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10 m-auto">
+            <div class="headline text-center">
+              <h2>Welcome to <span>“Creative Skills”</span></h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Orci
+                malesuada in commodo at id elit maecenas sed. Nulla penatibus at
+                enim, volutpat, molestie elit sed. Ullamcorper ullamcorper sed
+                risus, ut laoreet fringilla. Neque, hac netus tincidunt praesent
+                urna, consectetur et vel.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row welcome-row">
+          <div class="col-lg-6">
+            <div class="welcome-left">
+              <img src="images/welcome.png" class="img-fluid" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="welcome-right">
+              <h3>Why We Are Best?</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
+                vitae orci at sit non. Lorem tincidunt feugiat ut diam dolor
+                hendrerit dictum.
+              </p>
+              <div class="point">
+                <div class="points-item d-flex">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Mauris vitae orci at sit non.
+                  </span>
+                </div>
+                <div class="points-item d-flex">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Mauris vitae orci at sit non.
+                  </span>
+                </div>
+                <div class="points-item d-flex">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span
+                    >Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Mauris vitae orci at sit non.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Welcome End-->
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 ma-auto">
+            <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#one" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Web</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#two" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">Graphic</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#three" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Digital</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#four" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">3D Animation</button>
+              </li>
+
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+              <div class="tab-pane fade show active" id="one" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure aliquam tenetur mollitia voluptate dolorum itaque unde iusto laudantium consectetur error rerum natus nesciunt totam odio fuga dolorem, architecto delectus. Animi.</p>
+              </div>
+
+              <div class="tab-pane fade" id="two" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                  <h3>Graphic Design</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem pariatur ex voluptate, itaque est perspiciatis adipisci fuga cupiditate! Earum ducimus dicta molestiae incidunt non suscipit voluptatem repudiandae sapiente similique vitae! Nulla ab nihil, nemo quisquam numquam odit praesentium voluptas nam architecto facere. Magnam nihil aut cumque autem molestias suscipit velit.</p>
+              </div>
+
+              <div class="tab-pane fade" id="three" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                  <h3>Digital Marketing</h3>
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vitae atque voluptatem ratione iste aperiam quisquam totam placeat quas doloribus iure? Incidunt quaerat dolores libero sunt vero ut sequi nostrum mollitia dolorum commodi earum, doloremque laboriosam obcaecati inventore dolore architecto est.</p>
+              </div>
+              <div class="tab-pane fade" id="four" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                  <h3>3D Animation</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. In officiis perferendis iure eum dicta commodi tenetur rem sapiente corrupti debitis! Placeat officia numquam asperiores nemo?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Concern Start-->
+    <section id="concern">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="head">
+              <h2>Our Concerns</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <div class="concern-item">
+              <div class="c-logo">
+                <img src="images/cit_logo.png" alt="" />
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="text-end">
+                <a href="">See more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col" >
+            <div class="concern-item">
+              <div class="c-logo">
+                <img src="images/eschool.png" alt="" />
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="text-end">
+                <a href="">See more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="concern-item">
+              <div class="c-logo">
+                <img src="images/jnr.png" alt="" />
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="text-end">
+                <a href="">See more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="concern-item">
+              <div class="c-logo">
+                <img src="images/bright.png" alt="" />
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="text-end">
+                <a href="">See more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="concern-item">
+              <div class="c-logo">
+                <img src="images/edu.png" alt="" />
+              </div>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <div class="text-end">
+                <a href="">See more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Concern End-->
+
+    <!--grow start-->
+    <section id="grow">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="head">
+              <h2 class="text-end">We Are growing</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="grow-item text-center">
+              <h4>2000+</h4>
+              <p>Lorem Ipsum</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="grow-item text-center">
+              <h4>2000+</h4>
+              <p>Lorem Ipsum</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="grow-item text-center">
+              <h4>2000+</h4>
+              <p>Lorem Ipsum</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="grow-item text-center">
+              <h4>2000+</h4>
+              <p>Lorem Ipsum</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--grow End-->
+
+    <!--FAQ start-->
+    <section id="faq">
+      <div class="container">
+        <div class="row faq-gap">
+            <div class="col-lg-5 col-md-4">
+              <div class="faq-left">
+                <img src="images/faq.png" class="img-fluid" alt="">
+              </div>
+            </div>
+            <div class="col-lg-6 px-lg-0 offset-lg-1 col-md-8">
+              <div class="faq-right">
+                <div class="row">
+                  <div class="col-lg-12 px-lg-0">
+                    <div class="head">
+                      <h2>Frequently asked Questions</h2>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-lg-12">
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            Lorem ipsum dolor sit amet orci at sit ?
+                          </button>
+                        </h2>
+                        <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eu, nisi, libero, lobortis eu quis sed. Vel dictumst suspendisse placerat lectus in consequat. Lorem egestas eu risus lectus .</div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#two" aria-expanded="false" aria-controls="flush-collapseOne">
+                            Lorem ipsum dolor sit amet orci at sit ?
+                          </button>
+                        </h2>
+                        <div id="two" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eu, nisi, libero, lobortis eu quis sed. Vel dictumst suspendisse placerat lectus in consequat. Lorem egestas eu risus lectus .</div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#three" aria-expanded="false" aria-controls="flush-collapseOne">
+                            Lorem ipsum dolor sit amet orci at sit ?
+                          </button>
+                        </h2>
+                        <div id="three" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eu, nisi, libero, lobortis eu quis sed. Vel dictumst suspendisse placerat lectus in consequat. Lorem egestas eu risus lectus .</div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#four" aria-expanded="false" aria-controls="flush-collapseOne">
+                            Lorem ipsum dolor sit amet orci at sit ?
+                          </button>
+                        </h2>
+                        <div id="four" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eu, nisi, libero, lobortis eu quis sed. Vel dictumst suspendisse placerat lectus in consequat. Lorem egestas eu risus lectus .</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+    <!--FAQ End-->
+
+    <!--Success Start-->
+    <section id="success">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7 col-md-6">
+            <div class="success-left position-relative">
+                <img src="images/video-bg.png" class="img-fluid" alt="">
+                <i class="fa-regular fa-circle-play position-absolute"></i>
+            </div>
+          </div>
+          <div class="col-lg-5 col-md-6">
+            <div class="success-right">
+              <div class="head pb-0">
+                  <h2>Success Stories of Our Students</h2>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Orci malesuada in commodo at id elit maecenas sed.</p>
+                </div>
+                <div class="row right-p">
+                  <div class="col-lg-6 col-6">
+                      <div class="success-left position-relative right">
+                        <img src="images/success2.png" class="img-fluid" alt="">
+                        <i class="fa-regular fa-circle-play position-absolute"></i>
+                    </div>
+                  </div>
+                  <div class="col-lg-6 col-6">
+                      <div class="success-left position-relative right">
+                        <img src="images/success3.png" class="img-fluid" alt="">
+                        <i class="fa-regular fa-circle-play position-absolute"></i>
+                    </div>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Success End-->
+
+    <!--ready start-->
+    <section>
+      <div class="container">
+        <div class="ready-main">
+          <div class="row">
+            <div class="col-lg-6 col-md-6">
+              <div class="ready-left">
+                <img src="images/ready.png" class="img-fluid" alt="">
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6">
+              <div class="ready-right">
+                <h3>Are you ready to start learning?</h3>
+
+                <form action="" method="POST">
+                  <div class="field">
+                    <input type="text" placeholder="Your name">
+                  </div>
+                  <div class="field pb-0">
+                    <input type="email" placeholder="Your Mail">
+                  </div>
+                  <div class="field pb-0 text-end">
+                    <button type="submit" >Join Now</button>
+                  </div>
+                  
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--ready End-->
+
+    <!--footer start-->
+    <footer>
+      <div class="container">
+        <div class="fo">
+          <div class="row justify-content-between">
+              <div class="col-lg-6 col-xl-5 col-xxl-5 pe-0 col-md-7">
+                <div class="footer-left">
+                  <h3>A Little About <span>“CREATIVE SKILLS”</span></h3>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In netus sed id libero. Aenean lectus egestas nunc consectetur magna laoreet at. Elementum, viverra quam in urna, a suscipit elit tempor. Vitae ornare tincidunt at quisque massa.</p>
+                  <a href="">
+                    <img src="images/footerlogo.png" class="img-fluid" alt="">
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-6 col-xl-5 col-xxl-4 col-md-5">
+                <div class="footer-right text-end">
+                  <h3>Location</h3>
+                  <p>Momtaz Plaza (4th Floor) House#7, Road#4, Dhanmondi, Dhaka-1205</p>
+                  <h3>Find us on</h3>
+                  <div class="social">
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--footer End-->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
